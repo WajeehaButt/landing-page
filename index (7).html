@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UrbanCart | Premium Shopping Experience</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#818CF8',
+                        accent: '#F59E0B',
+                        background: '#F3F4F6',
+                        text: '#1F2937',
+                        card: '#FFFFFF'
+                    }
+
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="font-poppins bg-background text-text">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header
+        class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-xl border-b border-gray-200 shadow-sm">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex justify-between items-center h-20">
+
+                <!-- Logo -->
+
+                <a href="#"
+                    class="text-5xl font-extrabold text-primary tracking-wide hover:text-secondary transition">
+
+                    UrbanCart
+
+                </a>
+
+                <!-- Navigation -->
+
+                <nav class="hidden lg:flex space-x-10 font-medium">
+
+                    <a href="#"
+                        class="text-gray-700 hover:text-primary transition duration-300">
+                        Home
+                    </a>
+
+                    <a href="#"
+                        class="text-gray-700 hover:text-primary transition duration-300">
+                        Shop
+                    </a>
+
+                    <a href="#"
+                        class="text-gray-700 hover:text-primary transition duration-300">
+                        Categories
+                    </a>
+
+                    <a href="#"
+                        class="text-gray-700 hover:text-primary transition duration-300">
+                        About
+                    </a>
+
+                    <a href="#"
+                        class="text-gray-700 hover:text-primary transition duration-300">
+                        Contact
+                    </a>
+
+                </nav>
+
+                <!-- Button -->
+
+                <div class="hidden lg:block">
+
+                    <a href="#"
+                        class="bg-primary hover:bg-secondary text-white px-6 py-3 rounded-full font-semibold transition duration-300 shadow-lg">
+
+                        Sign In
+
+                    </a>
+
+                </div>
+
+                <!-- Mobile -->
+
+                <button class="lg:hidden text-3xl text-primary">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section
+        class="pt-40 pb-28 bg-gradient-to-br from-white via-indigo-50 to-gray-100">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- Left -->
+
+                <div>
+
+                    <span
+                        class="inline-flex items-center gap-2 bg-amber-100 text-accent px-5 py-2 rounded-full font-semibold">
+
+                        🔥 Biggest Sale of the Year
+
+                    </span>
+
+                    <h1
+                        class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-text leading-tight mt-8">
+
+                        Discover
+
+                        <span class="text-primary">
+
+                            Premium Shopping
+
+                        </span>
+
+                        Made Simple
+
+                    </h1>
+
+                    <p
+                        class="text-gray-600 text-lg leading-8 mt-8 max-w-xl">
+
+                        UrbanCart brings together premium brands, unbeatable
+                        prices, secure payments, and lightning-fast delivery.
+                        Shop confidently with thousands of quality products
+                        designed for your modern lifestyle.
+
+                    </p>
+
+                    <div class="flex flex-wrap gap-5 mt-10">
+
+                        <a href="#"
+                            class="bg-primary hover:bg-secondary text-white px-8 py-4 rounded-xl font-semibold shadow-lg transition">
+
+                            Shop Now
+
+                        </a>
+
+                        <a href="#"
+                            class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-4 rounded-xl font-semibold transition">
+
+                            Explore Collection
+
+                        </a>
+
+                    </div>
+
+                    <!-- Statistics -->
+
+                    <div class="grid grid-cols-3 gap-8 mt-16">
+
+                        <div>
+
+                            <h2 class="text-4xl font-bold text-primary">
+
+                                15K+
+
+                            </h2>
+
+                            <p class="text-gray-600 mt-2">
+
+                                Products
+
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <h2 class="text-4xl font-bold text-primary">
+
+                                50K+
+
+                            </h2>
+
+                            <p class="text-gray-600 mt-2">
+
+                                Happy Customers
+
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <h2 class="text-4xl font-bold text-primary">
+
+                                99%
+
+                            </h2>
+
+                            <p class="text-gray-600 mt-2">
+
+                                Positive Reviews
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right -->
+
+                <div>
+
+                    <img src="images/hero.png"
+                        alt="UrbanCart Hero Image"
+                        class="w-full drop-shadow-2xl">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES SECTION START ================= -->
+     <!-- ================= FEATURES SECTION ================= -->
+
+<section class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-primary font-semibold uppercase tracking-widest">
+                Why Choose UrbanCart
+            </span>
+
+            <h2 class="text-4xl lg:text-5xl font-bold text-text mt-4">
+                Premium Shopping Experience
+            </h2>
+
+            <p class="text-gray-600 mt-5 max-w-3xl mx-auto leading-8">
+                UrbanCart is designed to deliver a seamless shopping experience
+                with premium products, secure payments, fast delivery,
+                and world-class customer support.
+            </p>
+
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Card 1 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-primary text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    Fast Delivery
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Get your orders delivered quickly with trusted logistics partners
+                    and real-time tracking.
+                </p>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-secondary text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    Secure Payments
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Multiple secure payment options protected by modern encryption.
+                </p>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-accent text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    Premium Quality
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Every product is carefully selected to ensure exceptional quality.
+                </p>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-primary text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-rotate-left"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    Easy Returns
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Hassle-free returns and exchanges within 30 days.
+                </p>
+
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-secondary text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    24/7 Support
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Our dedicated customer care team is available anytime.
+                </p>
+
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="bg-card border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div class="w-16 h-16 rounded-2xl bg-accent text-white flex items-center justify-center text-2xl mb-6">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+
+                <h3 class="text-2xl font-bold text-text mb-4">
+                    Exclusive Deals
+                </h3>
+
+                <p class="text-gray-600 leading-7">
+                    Enjoy premium discounts, seasonal sales, and member-only offers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="py-24 bg-background">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- Image -->
+
+            <div>
+
+                <img src="images/about.png"
+                    alt="About UrbanCart"
+                    class="rounded-3xl shadow-2xl">
+
+            </div>
+
+            <!-- Content -->
+
+            <div>
+
+                <span class="uppercase tracking-widest text-primary font-semibold">
+                    About UrbanCart
+                </span>
+
+                <h2 class="text-4xl lg:text-5xl font-bold text-text mt-5 leading-tight">
+                    Bringing Premium Shopping
+                    To Everyone
+                </h2>
+
+                <p class="text-gray-600 mt-8 leading-8">
+
+                    UrbanCart is a premium online marketplace created for
+                    shoppers who value quality, affordability, and convenience.
+                    From fashion and electronics to home essentials,
+                    we carefully curate products from trusted brands.
+
+                </p>
+
+                <p class="text-gray-600 mt-6 leading-8">
+
+                    We combine secure payments, fast shipping,
+                    and exceptional customer service to create a shopping
+                    experience you'll love every time.
+
+                </p>
+
+                <a href="#"
+                    class="inline-block mt-10 bg-primary hover:bg-secondary text-white px-8 py-4 rounded-xl font-semibold shadow-lg transition">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SHOP CATEGORIES ================= -->
+
+<section class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-primary font-semibold uppercase tracking-widest">
+                Categories
+            </span>
+
+            <h2 class="text-4xl lg:text-5xl font-bold text-text mt-4">
+
+                Shop By Category
+
+            </h2>
+
+            <p class="text-gray-600 mt-5">
+
+                Browse thousands of premium products from our most popular categories.
+
+            </p>
+
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Category 1 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category1.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Electronics
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Category 2 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category2.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Fashion
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Category 3 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category3.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Home Decor
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Category 4 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category4.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Beauty
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Category 5 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category5.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Sports
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <!-- Category 6 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/category6.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-2xl font-bold text-text">
+                        Accessories
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED PRODUCTS START ================= -->
+ <!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="py-24 bg-background">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+
+        <div class="text-center mb-16">
+
+            <span class="text-primary uppercase tracking-widest font-semibold">
+                Featured Collection
+            </span>
+
+            <h2 class="text-4xl lg:text-5xl font-bold text-text mt-4">
+                Trending Products
+            </h2>
+
+            <p class="text-gray-600 mt-5 max-w-2xl mx-auto">
+                Discover our most-loved products with premium quality,
+                elegant design, and unbeatable prices.
+            </p>
+
+        </div>
+
+        <!-- Products -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Product 1 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+
+                <img src="images/product1.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <span class="bg-amber-100 text-accent px-3 py-1 rounded-full text-sm font-semibold">
+                        Best Seller
+                    </span>
+
+                    <h3 class="text-xl font-bold text-text mt-4">
+                        Wireless Headphones
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $89
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product2.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <span class="bg-indigo-100 text-primary px-3 py-1 rounded-full text-sm font-semibold">
+                        New
+                    </span>
+
+                    <h3 class="text-xl font-bold text-text mt-4">
+                        Smart Watch
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $129
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product3.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">
+                        Popular
+                    </span>
+
+                    <h3 class="text-xl font-bold text-text mt-4">
+                        Gaming Keyboard
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $69
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product4.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-semibold">
+                        Limited
+                    </span>
+
+                    <h3 class="text-xl font-bold text-text mt-4">
+                        Leather Backpack
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $110
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 5 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product5.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-text">
+                        Sneakers
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $79
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 6 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product6.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-text">
+                        DSLR Camera
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $499
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 7 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product7.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-text">
+                        Bluetooth Speaker
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $59
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Product 8 -->
+
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition">
+
+                <img src="images/product8.png"
+                    class="w-full h-64 object-cover">
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold text-text">
+                        Office Chair
+                    </h3>
+
+                    <div class="flex justify-between items-center mt-4">
+
+                        <span class="text-primary text-2xl font-bold">
+                            $199
+                        </span>
+
+                        <span class="text-accent">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="w-full mt-6 bg-primary hover:bg-secondary text-white py-3 rounded-xl font-semibold transition">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS START ================= -->
+ <!-- ================= TESTIMONIALS ================= -->
+
+<section class="py-24 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-primary uppercase tracking-widest font-semibold">
+                Testimonials
+            </span>
+
+            <h2 class="text-4xl lg:text-5xl font-bold text-text mt-4">
+                What Our Customers Say
+            </h2>
+
+            <p class="text-gray-600 mt-5 max-w-2xl mx-auto">
+                Thousands of happy customers trust UrbanCart for premium shopping experiences.
+            </p>
+
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Testimonial 1 -->
+
+            <div class="bg-white border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+
+                <img src="images/customer1.png"
+                    class="w-24 h-24 rounded-full mx-auto border-4 border-primary object-cover">
+
+                <h3 class="text-2xl font-bold text-center mt-6 text-text">
+                    Sarah Johnson
+                </h3>
+
+                <p class="text-primary text-center">
+                    Fashion Designer
+                </p>
+
+                <div class="text-accent text-center text-xl mt-4">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-600 mt-6 text-center leading-7">
+                    "UrbanCart always delivers high-quality products with amazing customer service."
+                </p>
+
+            </div>
+
+            <!-- Testimonial 2 -->
+
+            <div class="bg-white border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+
+                <img src="images/customer2.png"
+                    class="w-24 h-24 rounded-full mx-auto border-4 border-primary object-cover">
+
+                <h3 class="text-2xl font-bold text-center mt-6 text-text">
+                    Michael Brown
+                </h3>
+
+                <p class="text-primary text-center">
+                    Software Engineer
+                </p>
+
+                <div class="text-accent text-center text-xl mt-4">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-600 mt-6 text-center leading-7">
+                    "Fast delivery, secure payments, and beautiful products. Highly recommended!"
+                </p>
+
+            </div>
+
+            <!-- Testimonial 3 -->
+
+            <div class="bg-white border border-gray-200 rounded-3xl p-8 shadow-lg hover:shadow-2xl transition">
+
+                <img src="images/customer3.png"
+                    class="w-24 h-24 rounded-full mx-auto border-4 border-primary object-cover">
+
+                <h3 class="text-2xl font-bold text-center mt-6 text-text">
+                    Emily Wilson
+                </h3>
+
+                <p class="text-primary text-center">
+                    Entrepreneur
+                </p>
+
+                <div class="text-accent text-center text-xl mt-4">
+                    ★★★★★
+                </div>
+
+                <p class="text-gray-600 mt-6 text-center leading-7">
+                    "UrbanCart has become my favorite online shopping destination."
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="py-24 bg-background">
+
+    <div class="max-w-5xl mx-auto px-6">
+
+        <div class="text-center mb-16">
+
+            <span class="text-primary uppercase tracking-widest font-semibold">
+                FAQ
+            </span>
+
+            <h2 class="text-4xl font-bold text-text mt-4">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="text-gray-600 mt-4">
+                Everything you need to know before shopping.
+            </p>
+
+        </div>
+
+        <div class="space-y-6">
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow">
+
+                <h3 class="text-xl font-semibold text-text">
+                    How long does delivery take?
+                </h3>
+
+                <p class="text-gray-600 mt-3">
+                    Orders are usually delivered within 3–7 business days.
+                </p>
+
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow">
+
+                <h3 class="text-xl font-semibold text-text">
+                    Can I return my order?
+                </h3>
+
+                <p class="text-gray-600 mt-3">
+                    Yes. We offer a hassle-free 30-day return policy.
+                </p>
+
+            </div>
+
+            <div class="bg-white border border-gray-200 rounded-2xl p-6 shadow">
+
+                <h3 class="text-xl font-semibold text-text">
+                    Which payment methods do you accept?
+                </h3>
+
+                <p class="text-gray-600 mt-3">
+                    Credit Cards, Debit Cards, PayPal, JazzCash, EasyPaisa and Cash on Delivery.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="py-24 bg-gradient-to-r from-primary to-secondary">
+
+    <div class="max-w-4xl mx-auto text-center px-6">
+
+        <h2 class="text-4xl lg:text-5xl font-bold text-white">
+            Join Our Newsletter
+        </h2>
+
+        <p class="text-white/90 text-lg mt-6 leading-8">
+            Subscribe to receive exclusive offers, new arrivals,
+            and premium shopping updates directly in your inbox.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+                class="px-6 py-4 rounded-xl w-full sm:w-96 text-text outline-none">
+
+            <button
+                class="bg-accent hover:bg-amber-500 text-white px-8 py-4 rounded-xl font-semibold transition">
+
+                Subscribe
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-white border-t border-gray-200 py-16">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <!-- Company -->
+
+            <div>
+
+                <h2 class="text-4xl font-extrabold text-primary">
+                    UrbanCart
+                </h2>
+
+                <p class="text-gray-600 mt-5 leading-8">
+                    UrbanCart is your trusted online marketplace offering premium
+                    products, secure shopping, fast delivery, and exceptional customer service.
+                </p>
+
+            </div>
+
+            <!-- Links -->
+
+            <div>
+
+                <h3 class="text-xl font-bold mb-5 text-text">
+                    Quick Links
+                </h3>
+
+                <ul class="space-y-3">
+
+                    <li><a href="#" class="text-gray-600 hover:text-primary">Home</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-primary">Shop</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-primary">Categories</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-primary">About</a></li>
+                    <li><a href="#" class="text-gray-600 hover:text-primary">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div>
+
+                <h3 class="text-xl font-bold mb-5 text-text">
+                    Contact
+                </h3>
+
+                <ul class="space-y-3 text-gray-600">
+
+                    <li>📧 info@urbancart.com</li>
+                    <li>📞 +92 300 1234567</li>
+                    <li>📍 Lahore, Pakistan</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Social -->
+
+            <div>
+
+                <h3 class="text-xl font-bold mb-5 text-text">
+                    Follow Us
+                </h3>
+
+                <div class="flex gap-5 text-2xl">
+
+                    <a href="#" class="text-primary hover:text-secondary transition">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="#" class="text-primary hover:text-secondary transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="text-primary hover:text-secondary transition">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" class="text-primary hover:text-secondary transition">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="my-10 border-gray-300">
+
+        <div class="text-center text-gray-500">
+
+            © 2026 <span class="font-semibold text-primary">UrbanCart</span>.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
